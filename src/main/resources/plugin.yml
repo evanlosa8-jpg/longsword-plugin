@@ -1,0 +1,17 @@
+name: Longsword
+version: 1.0.0
+main: com.example.longsword.LongswordPlugin
+api-version: "1.21"
+description: Adds a craftable Longsword with extended reach and AOE knockback.
+author: example
+
+commands:
+  longsword:
+    description: Gives you a Longsword.
+    usage: /longsword
+    permission: longsword.give
+
+permissions:
+  longsword.give:
+    description: Allows use of /longsword
+    default: op
